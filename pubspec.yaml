@@ -1,0 +1,8 @@
+name: edge_dart_lru_ttl_cache
+description: O(1) memory-bounded LinkedHashMap LRU cache with per-entry TTL expiration.
+version: 1.0.0
+homepage: https://tools.elnemer-ai.com/dev/
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dev_dependencies:
+  test: ^1.24.0
